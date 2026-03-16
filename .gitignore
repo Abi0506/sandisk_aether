@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# ML artifacts / data
+up2_bbm/backend/ml/models/
+up2_bbm/backend/ml/data/
+up2_bbm/backend/sim_nand_log/
+
+# PRISM-FW artifacts
+up2_bbm/prism_fw/models/
+up2_bbm/prism_fw/data/
+herald_uart.log
+herald_alerts.json
+
+# Node / frontend
+up2_bbm/frontend/node_modules/
+up2_bbm/frontend/dist/
+
+# IDE / OS
+.vscode/*.log
+.DS_Store
+Thumbs.db

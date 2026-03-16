@@ -1,0 +1,19 @@
+[
+  "FAIL  [BBM] BBM import/instantiation --- REASON: 'WordLineHealthMatrix' object has no attribute 'get_good_wl_fraction'",
+  "FAIL  [BBM] BBM sub-test --- REASON: Depends on BBM import",
+  "FAIL  [BBM] BBM sub-test --- REASON: Depends on BBM import",
+  "FAIL  [BBM] BBM sub-test --- REASON: Depends on BBM import",
+  "FAIL  [BBM] BBM sub-test --- REASON: Depends on BBM import",
+  "FAIL  [BBM] BBM sub-test --- REASON: Depends on BBM import",
+  "FAIL  [BBM] BBM sub-test --- REASON: Depends on BBM import",
+  "FAIL  [BBM] BBM sub-test --- REASON: Depends on BBM import",
+  "FAIL  [BBM] BBM sub-test --- REASON: Depends on BBM import",
+  "FAIL  [BBM] BBM sub-test --- REASON: Depends on BBM import",
+  "FAIL  [BBM] BBM sub-test --- REASON: Depends on BBM import",
+  "FAIL  [BBM] BBM sub-test --- REASON: Depends on BBM import",
+  "FAIL  [SURVIVAL] CTF CI width is non-zero (bootstrap working) --- REASON: CI has zero width - bootstrap resampling may not be working",
+  "FAIL  [ML] svr_vref_regressor.pkl exists --- REASON: Missing - run training script",
+  "FAIL  [OOB] decrypt_oob() returns None for tampered packet --- REASON: AES-GCM accepted tampered packet - authentication broken!",
+  "Total: 118 checks | PASS: 103 | FAIL: 15",
+  "Look for FAIL lines above and apply the listed prompts."
+]

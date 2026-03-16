@@ -1,0 +1,43 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "PRISM-FW Backend",
+      "type": "python",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["main:app", "--reload", "--port", "8000"],
+      "cwd": "${workspaceFolder}/backend",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Train TCN",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/prism_fw/train/train_tcn.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Train All Models",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/prism_fw/train/train_all.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Arduino Bridge",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/prism_fw/herald/prism_to_arduino.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run Tests",
+      "type": "python",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["prism_fw/tests/", "-v"],
+      "console": "integratedTerminal"
+    }
+  ]
+}

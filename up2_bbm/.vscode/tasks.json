@@ -1,0 +1,43 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Install Python deps",
+      "type": "shell",
+      "command": "pip install -r requirements.txt",
+      "options": { "cwd": "${workspaceFolder}/up2_bbm/backend" }
+    },
+    {
+      "label": "Install Frontend deps",
+      "type": "shell",
+      "command": "npm install",
+      "options": { "cwd": "${workspaceFolder}/up2_bbm/frontend" }
+    },
+    {
+      "label": "Start Frontend Dev Server",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": { "cwd": "${workspaceFolder}/up2_bbm/frontend" },
+      "isBackground": true
+    },
+    {
+      "label": "Train ML Models",
+      "type": "shell",
+      "command": "python -c \"from ml import run_full_ml_pipeline; run_full_ml_pipeline(force_retrain=True)\"",
+      "options": { "cwd": "${workspaceFolder}/up2_bbm/backend" }
+    },
+    {
+      "label": "Train PRISM-FW Models",
+      "type": "shell",
+      "command": "python prism_fw/train/train_all.py",
+      "options": { "cwd": "${workspaceFolder}/up2_bbm" }
+    },
+    {
+      "label": "Start HERALD Receiver",
+      "type": "shell",
+      "command": "python prism_fw/herald/herald_receiver.py",
+      "options": { "cwd": "${workspaceFolder}/up2_bbm" },
+      "isBackground": true
+    }
+  ]
+}

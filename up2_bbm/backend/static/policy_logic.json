@@ -1,0 +1,1598 @@
+{
+  "truth_table": [
+    {
+      "input_bits": 0,
+      "tiers": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 1,
+      "tiers": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 2,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 3,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 4,
+      "tiers": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 5,
+      "tiers": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 6,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 7,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 8,
+      "tiers": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 9,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 10,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 11,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 12,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 13,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 14,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 15,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 16,
+      "tiers": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 17,
+      "tiers": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 18,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 19,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 20,
+      "tiers": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 21,
+      "tiers": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 22,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 23,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 24,
+      "tiers": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 25,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 26,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 27,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 28,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 29,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 30,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 31,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 32,
+      "tiers": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 33,
+      "tiers": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 34,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 35,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 36,
+      "tiers": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 37,
+      "tiers": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 38,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 39,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 40,
+      "tiers": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 41,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 42,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 43,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 44,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 45,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 46,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 47,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 48,
+      "tiers": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 49,
+      "tiers": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 50,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 51,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 52,
+      "tiers": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 53,
+      "tiers": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 54,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 55,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 56,
+      "tiers": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 57,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 1,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 58,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 0
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 59,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 1
+      },
+      "dontcare": false
+    },
+    {
+      "input_bits": 60,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 61,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 62,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    },
+    {
+      "input_bits": 63,
+      "tiers": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "dontcare": true
+    }
+  ],
+  "min_expr": "BCD' + AC'D + BC'D",
+  "gate_count_before": 240,
+  "gate_count_after": 24,
+  "c_snippet": "/* PRISM-FW AMPE Policy \u2014 QM-minimized */\n/* Gate reduction: 240 \u2192 24 literals (90.0% saved) */\n\nuint8_t ampe_tier_fw(uint8_t R, uint8_t beta, uint8_t trend) {\n  if ((R&1) && (R>>1&1)) return 4; /* RETIREMENT */\n  if ((!(R&1)) && (R>>1&1) && (trend>>1&1)) return 3; /* AGGRESSIVE */\n  if ((!(R&1)) && (R>>1&1) && (!(trend>>1&1)) || (R&1) && (!(R>>1&1)) && (beta>>1&1)) return 2; /* MITIGATION */\n  if ((!(R&1)) && (!(R>>1&1)) && (trend&1) && (!(trend>>1&1)) || (R&1) && (!(R>>1&1)) && (!(beta>>1&1))) return 1; /* ELEVATED */\n  return 0; /* NORMAL */\n}",
+  "tiers": {
+    "0": {
+      "expression": "NOT R0 AND NOT R1 AND NOT T0 OR NOT R0 AND NOT R1 AND T1",
+      "before": 54,
+      "after": 6,
+      "reduction_pct": 88.9,
+      "minterms": [
+        0,
+        4,
+        8,
+        32,
+        36,
+        40,
+        48,
+        52,
+        56
+      ]
+    },
+    "1": {
+      "expression": "NOT R0 AND NOT R1 AND T0 AND NOT T1 OR R0 AND NOT R1 AND NOT B1",
+      "before": 66,
+      "after": 7,
+      "reduction_pct": 89.4,
+      "minterms": [
+        1,
+        5,
+        16,
+        17,
+        20,
+        21,
+        24,
+        33,
+        37,
+        49,
+        53
+      ]
+    },
+    "2": {
+      "expression": "NOT R0 AND R1 AND NOT T1 OR R0 AND NOT R1 AND B1",
+      "before": 48,
+      "after": 6,
+      "reduction_pct": 87.5,
+      "minterms": [
+        6,
+        9,
+        10,
+        22,
+        25,
+        26,
+        41,
+        57
+      ]
+    },
+    "3": {
+      "expression": "NOT R0 AND R1 AND T1",
+      "before": 24,
+      "after": 3,
+      "reduction_pct": 87.5,
+      "minterms": [
+        38,
+        42,
+        54,
+        58
+      ]
+    },
+    "4": {
+      "expression": "R0 AND R1",
+      "before": 48,
+      "after": 2,
+      "reduction_pct": 95.8,
+      "minterms": [
+        7,
+        11,
+        23,
+        27,
+        39,
+        43,
+        55,
+        59
+      ]
+    },
+    "total": {
+      "before": 240,
+      "after": 24,
+      "reduction_pct": 90.0
+    },
+    "truth_table": [
+      {
+        "input_bits": 0,
+        "tiers": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 1,
+        "tiers": {
+          "0": 0,
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 2,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 3,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 4,
+        "tiers": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 5,
+        "tiers": {
+          "0": 0,
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 6,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 7,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 8,
+        "tiers": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 9,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 10,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 11,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 12,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 13,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 14,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 15,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 16,
+        "tiers": {
+          "0": 0,
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 17,
+        "tiers": {
+          "0": 0,
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 18,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 19,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 20,
+        "tiers": {
+          "0": 0,
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 21,
+        "tiers": {
+          "0": 0,
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 22,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 23,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 24,
+        "tiers": {
+          "0": 0,
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 25,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 26,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 27,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 28,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 29,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 30,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 31,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 32,
+        "tiers": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 33,
+        "tiers": {
+          "0": 0,
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 34,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 35,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 36,
+        "tiers": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 37,
+        "tiers": {
+          "0": 0,
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 38,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 39,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 40,
+        "tiers": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 41,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 42,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 43,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 44,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 45,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 46,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 47,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 48,
+        "tiers": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 49,
+        "tiers": {
+          "0": 0,
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 50,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 51,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 52,
+        "tiers": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 53,
+        "tiers": {
+          "0": 0,
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 54,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 55,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 56,
+        "tiers": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 57,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 58,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 0
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 59,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1
+        },
+        "dontcare": false
+      },
+      {
+        "input_bits": 60,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 61,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 62,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      },
+      {
+        "input_bits": 63,
+        "tiers": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0
+        },
+        "dontcare": true
+      }
+    ],
+    "min_expr": "BCD' + AC'D + BC'D",
+    "gate_count_before": 240,
+    "gate_count_after": 24,
+    "c_snippet": "/* PRISM-FW AMPE Policy \u2014 QM-minimized */\n/* Gate reduction: 240 \u2192 24 literals (90.0% saved) */\n\nuint8_t ampe_tier_fw(uint8_t R, uint8_t beta, uint8_t trend) {\n  if ((R&1) && (R>>1&1)) return 4; /* RETIREMENT */\n  if ((!(R&1)) && (R>>1&1) && (trend>>1&1)) return 3; /* AGGRESSIVE */\n  if ((!(R&1)) && (R>>1&1) && (!(trend>>1&1)) || (R&1) && (!(R>>1&1)) && (beta>>1&1)) return 2; /* MITIGATION */\n  if ((!(R&1)) && (!(R>>1&1)) && (trend&1) && (!(trend>>1&1)) || (R&1) && (!(R>>1&1)) && (!(beta>>1&1))) return 1; /* ELEVATED */\n  return 0; /* NORMAL */\n}",
+    "kmap_images": {
+      "0": {
+        "png": "/static/kmaps/ampe_tier_0.png",
+        "svg": "/static/kmaps/ampe_tier_0.svg"
+      },
+      "1": {
+        "png": "/static/kmaps/ampe_tier_1.png",
+        "svg": "/static/kmaps/ampe_tier_1.svg"
+      },
+      "2": {
+        "png": "/static/kmaps/ampe_tier_2.png",
+        "svg": "/static/kmaps/ampe_tier_2.svg"
+      },
+      "3": {
+        "png": "/static/kmaps/ampe_tier_3.png",
+        "svg": "/static/kmaps/ampe_tier_3.svg"
+      },
+      "4": {
+        "png": "/static/kmaps/ampe_tier_4.png",
+        "svg": "/static/kmaps/ampe_tier_4.svg"
+      }
+    }
+  },
+  "kmap_images": {
+    "0": {
+      "png": "/static/kmaps/ampe_tier_0.png",
+      "svg": "/static/kmaps/ampe_tier_0.svg"
+    },
+    "1": {
+      "png": "/static/kmaps/ampe_tier_1.png",
+      "svg": "/static/kmaps/ampe_tier_1.svg"
+    },
+    "2": {
+      "png": "/static/kmaps/ampe_tier_2.png",
+      "svg": "/static/kmaps/ampe_tier_2.svg"
+    },
+    "3": {
+      "png": "/static/kmaps/ampe_tier_3.png",
+      "svg": "/static/kmaps/ampe_tier_3.svg"
+    },
+    "4": {
+      "png": "/static/kmaps/ampe_tier_4.png",
+      "svg": "/static/kmaps/ampe_tier_4.svg"
+    }
+  },
+  "logic_optimization": {
+    "method": "kmap",
+    "input_expression": "!R0 & R1 & !T1 | R0 & !R1 & B1",
+    "optimized_expression": "(B1 & R0 & !R1) | (!R0 & R1 & !T1)",
+    "variables": [
+      "B1",
+      "R0",
+      "R1",
+      "T1"
+    ],
+    "operation_count": 8,
+    "logic_depth": 4,
+    "estimated_cpu_cycles": 18,
+    "before_cost": {
+      "operation_count": 8,
+      "logic_depth": 4,
+      "estimated_cpu_cycles": 18,
+      "op_breakdown": {
+        "AND": 4,
+        "OR": 1,
+        "NOT": 3
+      }
+    },
+    "after_cost": {
+      "operation_count": 8,
+      "logic_depth": 4,
+      "estimated_cpu_cycles": 18,
+      "op_breakdown": {
+        "AND": 4,
+        "OR": 1,
+        "NOT": 3
+      }
+    },
+    "implicants": [
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "bdd_equivalent": true
+  }
+}
